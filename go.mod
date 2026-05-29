@@ -1,3 +1,3 @@
-module wsdl-downloader
+module github.com/tumarsal/wsdl-downloader
 
-go 1.21
+go 1.25.5
